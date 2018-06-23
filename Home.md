@@ -6,7 +6,7 @@ Welcome to the 3kazu8 wiki!
 * 場所：[]()
 * 申し込み：[xxx](https://connpass.com/)
 
-## 参加者
+## サイト一覧
 
 | 種別 | 名称 | 説明 |
 | --- | --- | ---: |
