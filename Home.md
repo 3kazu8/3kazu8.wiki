@@ -10,7 +10,6 @@ Welcome to the 3kazu8 wiki!
 
 | 名称 | 説明|
 | --- | :--- |
-| ああ | 知見 |
 | ML | 機械学習の手法など |
 | Deep | ディープラーニング関係 |
 | Kaggle | 色々 |
