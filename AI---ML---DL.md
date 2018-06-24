@@ -12,4 +12,4 @@
 
 ## Deep learning
 * [arXivTimes](https://github.com/arXivTimes/arXivTimes)
-　　＊ 機械学習関係の論文を調査し、共有するためのリポジトリです。
+　　* 機械学習関係の論文を調査し、共有するためのリポジトリです。
