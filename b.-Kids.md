@@ -11,5 +11,5 @@
 
 ---
 ### News
-* [2018年1月10日 プログラミングで算数を学ぶための教材「ScratchMaths」日本語版を無償公開](https://ict-enews.net/2018/01/10tfe/)
-* [2018年4月24日 初めてのプログラミング体験に小学生が歓声　icTenプログラミングDay](https://ict-enews.net/2018/04/24icten/)
+* [プログラミングで算数を学ぶための教材「ScratchMaths」日本語版を無償公開](https://ict-enews.net/2018/01/10tfe/)
+* [初めてのプログラミング体験に小学生が歓声　icTenプログラミングDay](https://ict-enews.net/2018/04/24icten/)
