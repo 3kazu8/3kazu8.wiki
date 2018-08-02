@@ -1,6 +1,6 @@
 * Stay hungry,Stay foolish<br>
   ハングリーであれ。愚か者であれ。<br>
-  (スティーブ・ジョブズ)
+  (Whole Earth Catalogue　/ スティーブ・ジョブズ)
 * All your dreams can come true if you have the courage to pursue them.<br>
   追い求める勇気があれば、すべての夢はかなう。<br>
   （Walt Disney / ウォルト・ディズニー）<br>
