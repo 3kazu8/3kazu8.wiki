@@ -28,4 +28,7 @@
 ---
 ### その他
 * [新社会人にオススメする1日の生産性をあげるタスク消化6個のコツ](https://tech.gunosy.io/entry/todo_management)
+* [新人プログラマの時に知っておきたかったハマったときのフローチャートと基本思考](https://blog.mmmcorp.co.jp/blog/2017/04/24/problem-solving/)
 * [エンジニアの情報収集法まとめ](https://qiita.com/nesheep5/items/e7196ba496e59bb2aa28)
+* [トップレベルのコンピュータエンジニアなら普段からチェックして当然の技術系メディアN選](https://kuenishi.hatenadiary.jp/entry/2018/04/13/022908)
+* [今、世界レベルで求められるプロダクトマネージャーのマインドセットとは？](https://goodpatch.com/blog/davide-interview/)
