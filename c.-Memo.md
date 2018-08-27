@@ -50,6 +50,10 @@
 * [今、世界レベルで求められるプロダクトマネージャーのマインドセットとは？](https://goodpatch.com/blog/davide-interview/)
 * [【note版】パワポ資料をぐっと魅力的にしてくれる「アイコン」をまとめました。すべて無料です！](https://note.mu/noritoku/n/nda18a1b13c9c)
 ---
+* [Qiita|numpyの使い方](https://qiita.com/jyori112/items/a15658d1dd17c421e1e2)
+* [NumPyの基本](https://deepage.net/features/numpy/)
+* [NumPy入門 サンプル集](https://algorithm.joho.info/programming/python/numpy-sample-code/)
+* [NumPy 配列の基礎](http://www.kamishima.net/mlmpyja/nbayes1/ndarray.html)
 * Pythonのコーディング規約PEP8を要約してみる(1)   (https://qiita.com/sartan123/items/7385e907400c4c407eae)
 * Pythonのコーディング規約PEP8を要約してみる(2)  (https://qiita.com/sartan123/items/a74010b06f47792e7660)
 * [Python3] 構文・コメントの書き方　(http://www.hiskip.com/pg-notes/lang/python/python3-primer/658.html)
