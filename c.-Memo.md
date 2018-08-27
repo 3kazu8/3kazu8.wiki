@@ -12,6 +12,8 @@
 * [【新入社員必見】　デキる新人になる6つの方法～基礎編～](http://www.younagilog.com/entry/2016/12/02/210605)
 * [【保存版】1日に3回プログラミング勉強法を聞かれるのでまとめてみる](https://www.yukisako.xyz/entry/howtoprogramming)
 * [【保存版】社会人が働きながらTOEICスコア900を取るための心構えと勉強法を全て公開する。](http://www.younagilog.com/entry/2017/01/18/%E7%A4%BE%E4%BC%9A%E4%BA%BA3%E5%B9%B4%E7%9B%AE%E3%81%AE%E5%83%95%E3%81%8C%E7%8B%AC%E5%AD%A6%E3%81%A7TOEIC600%E7%82%B9%E3%81%8B%E3%82%89900%E7%82%B9%E3%81%AB%E4%BC%B8%E3%81%B0%E3%81%97%E3%81%9F%E5%8B%89)
+* [非エンジニアが最速でSQLをマスターする方法](https://tech.gunosy.io/entry/sql-tutorial)
+
 ---
 ### 質問
 * [質問は恥ではないし役に立つ](https://qiita.com/seki_uk/items/4001423b3cd3db0dada7)
