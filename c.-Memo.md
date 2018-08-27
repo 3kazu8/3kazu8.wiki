@@ -1,3 +1,17 @@
+### Udemy
+* [Udemyで学べる機械学習を全部見てみたんで、お勧め報告](https://qiita.com/kurosawa_kuro/items/63e13e6336613d79493a)
+* [1日10分から学べる！デザイナー向けのUdemy動画講座７選](https://uxmilk.jp/68530)
+* [【おすすめ講座】Udemyで30万使った僕の厳選コース12選。Pythonによる機械学習から割引で買った料理講座まで幅広く評判をご紹介](https://www.flo-shot.com/entry/2017/12/28/142945)
+* [【新年度スキルアップ応援！】Udemyおすすめ最新オンライン動画講座6選＋α（全35講座 読者特別価格 最大93％オフ）](https://liginc.co.jp/400750)
+* [【現役エンジニアが厳選】Udemyおすすめプログラミング講座ベスト4！](https://www.yuta-u.com/load-to-enginner/recommend-udemy-lesson)
+* [プログラミング学習にUdemyをオススメするこれだけの理由](https://programmingnavi.com/147/)
+* [みんなのAI講座 ゼロからPythonで学ぶ人工知能と機械学習](https://www.udemy.com/learning-ai/?utm_source=adwords-intl&utm_medium=udemyads&utm_campaign=20180605-Japan&moon=iapetus&utm_term=_._ag_56182118375_._kw_udemy%20python_._ad_274863415674_._de_c_._dm__._pl__._ti_kwd-400643436230_._li_9053338_._pd__._)
+* [【Udemyセール中！おすすめ講座】Webデザイン・プログラミング他おすすめのコースとキャンペーン情報まとめ](http://lifeiscolourful.hatenablog.com/entry/udemy-good-videos)
+* [Udemyで学べるWEBエンジニア向け動画](https://j-info1.com/udemy-2)
+* [独学におすすめの学習オンラインコースUdemy（ユーデミー）徹底解説！](https://taitokatsumata.com/archives/1665)
+* [【ゼロからおさらい】統計学の基礎](https://www.udemy.com/datamix_basic/)
+* [Udemyのデータサイエンス入門がおすすめ](https://kishikorofreee.com/entry/2017/11/30/udemy-python)
+
 ### 教育、研修
 * [新卒ソフトウェアエンジニアのための技術書100冊](https://techlife.cookpad.com/entry/2015/03/31/093000)
 * [はてブ1000超の新人研修！ ITエンジニア教育のポイントをリクルートテクノロジーズに聞いた](http://hrnabi.com/2017/08/30/15016/)
