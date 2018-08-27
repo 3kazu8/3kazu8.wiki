@@ -34,6 +34,7 @@
 * [エンジニアの情報収集法まとめ](https://qiita.com/nesheep5/items/e7196ba496e59bb2aa28)
 * [トップレベルのコンピュータエンジニアなら普段からチェックして当然の技術系メディアN選](https://kuenishi.hatenadiary.jp/entry/2018/04/13/022908)
 * [今、世界レベルで求められるプロダクトマネージャーのマインドセットとは？](https://goodpatch.com/blog/davide-interview/)
+* [【note版】パワポ資料をぐっと魅力的にしてくれる「アイコン」をまとめました。すべて無料です！](https://note.mu/noritoku/n/nda18a1b13c9c)
 ---
 * Pythonのコーディング規約PEP8を要約してみる(1)   (https://qiita.com/sartan123/items/7385e907400c4c407eae)
 * Pythonのコーディング規約PEP8を要約してみる(2)  (https://qiita.com/sartan123/items/a74010b06f47792e7660)
