@@ -32,3 +32,11 @@
 * [エンジニアの情報収集法まとめ](https://qiita.com/nesheep5/items/e7196ba496e59bb2aa28)
 * [トップレベルのコンピュータエンジニアなら普段からチェックして当然の技術系メディアN選](https://kuenishi.hatenadiary.jp/entry/2018/04/13/022908)
 * [今、世界レベルで求められるプロダクトマネージャーのマインドセットとは？](https://goodpatch.com/blog/davide-interview/)
+---
+* Pythonのコーディング規約PEP8を要約してみる(1)   (https://qiita.com/sartan123/items/7385e907400c4c407eae)
+* Pythonのコーディング規約PEP8を要約してみる(2)  (https://qiita.com/sartan123/items/a74010b06f47792e7660)
+* [Python3] 構文・コメントの書き方　(http://www.hiskip.com/pg-notes/lang/python/python3-primer/658.html)
+* RECRUIT 過去の出題例 (https://www.rco.recruit.co.jp/career/engineer/entry/)
+* Pythonのデバックとテストモジュール (https://qiita.com/0xfffffff7/items/b0c3a747522943df434f)
+* Pythonデバッガ(pdb)とテスト(pytest)についてのメモ(https://nwpct1.hatenablog.com/entry/python-pytest-tox-pdb)
+* Pythonコードの単体テスト (https://docs.microsoft.com/ja-jp/visualstudio/python/unit-testing-python-in-visual-studio)
