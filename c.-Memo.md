@@ -1,3 +1,19 @@
+### 質問
+https://browserobo.github.io/hackathon2017/docs/20170318-WoT-ka.pdf
+https://qiita.com/yumetodo/items/a242e13c1a4ccf63296f
+https://www.slideshare.net/yukihiro_matz/ss-11685113?from_m_app=ios
+https://enterprisezine.jp/iti/detail/3826
+http://www.itmedia.co.jp/enterprise/spv/0703/26/news021.html#l_psfig1.jpg
+https://furien.jp/columns/264/
+https://kuguru.jp/3716
+https://pg-happy.jp/programming-syurui.html
+https://progra.org/blog/108/
+http://www.fu.is.saga-u.ac.jp/~yaman/PROGRAM2/prog.pdf
+https://www.sejuku.net/blog/2100
+http://beginner-goran.com/type/
+https://tech-camp.in/note/technology/42422/
+
+---
 ### Udemy
 * [Udemyで学べる機械学習を全部見てみたんで、お勧め報告](https://qiita.com/kurosawa_kuro/items/63e13e6336613d79493a)
 * [1日10分から学べる！デザイナー向けのUdemy動画講座７選](https://uxmilk.jp/68530)
