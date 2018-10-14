@@ -19,3 +19,6 @@ Welcome to the 3kazu8 wiki!
 - [SIGGRAPH 2018](https://s2018.siggraph.org/)  
   * [バンクーバーで開催される「SIGGRAPH 2018」で6つの研究を発表します](https://digitalnature.slis.tsukuba.ac.jp/2018/08/dng-siggraph-2018/)
 - [ECCV 2018](https://eccv2018.org/)
+
+### News
+- [ガートナーが「日本におけるテクノロジのハイプサイクル」2018年版発表](https://www.publickey1.jp/blog/18/devops2018.html)
