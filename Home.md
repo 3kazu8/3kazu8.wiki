@@ -22,3 +22,5 @@ Welcome to the 3kazu8 wiki!
 
 ### News
 - [ガートナーが「日本におけるテクノロジのハイプサイクル」2018年版発表](https://www.publickey1.jp/blog/18/devops2018.html)
+
+http://www.fantastics.me/documents/service/SNSuserdata_201803.pdf
