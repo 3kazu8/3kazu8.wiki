@@ -72,6 +72,7 @@ https://note.mu/daikawai/n/n1e2e33e8b061
 | YouTue |トヨタ WRC復帰への軌跡 〜ゼロからチームを創り上げた男たち〜|https://youtu.be/MRAP4JN8HUA|
 | YouTue |DAY1-3 YARIS WRCエンジン開発秘話|https://youtu.be/lFCyc_iWcsY|
 | YouTue |2018 WRCチャンピオンマシン, ヤリスは異次元世界!!TGRF RALLY,SS1,7台走行Yaris@Fuji|https://youtu.be/78PGnO6NT38|
+| YouTue |ヤリスWRC × トミ・マキネン【モースポフェス2019鈴鹿】Yaris WRC × Tommi Mäkinen|https://youtu.be/Wb0g850l97Y|
 
 ---
 | CATEGORY | AR/VR/MR/PV | URL|
