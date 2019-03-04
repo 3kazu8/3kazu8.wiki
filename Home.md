@@ -37,3 +37,21 @@ http://www.fantastics.me/documents/service/SNSuserdata_201803.pdf
 ### UX/UI
 Adobe XDについていろいろ調べてみたのでまとめてみた
 https://note.mu/daikawai/n/n1e2e33e8b061
+
+| CATEGORY | Name | URL|
+| --- | :--- | :--- |
+| 雑誌 |モーターファン・イラストレーテッドVol.70「次世代主力エンジンの実力」| http://motorfan-i.com/mfi/70/|
+| 雑誌 |モーターファン・イラストレーテッドVol.73「つなぐ・とめる・はめる」| http://motorfan-i.com/mfi/73/|
+| 雑誌 |モーターファン・イラストレーテッドVol.87「ボディ・コンストラクションⅢ」| http://motorfan-i.com/mfi/87/|
+| 雑誌 |モーターファン・イラストレーテッド Vol.101「パワートレーン＆サスペンション徹底評価」| http://motorfan-i.com/mfi/101/|
+| 雑誌 |モーターファン・イラストレーテッド Vol.105「MTの逆襲〜MT/AMTの技術革新」| http://motorfan-i.com/mfi/105/|
+| 雑誌 |モーターファン・イラストレーテッド Vol.125「The 全輪駆動」| http://motorfan-i.com/mfi/125/|
+| 雑誌 |モーターファン・イラストレーテッド Vol.130「「剛性」と「強度」」| http://motorfan-i.com/mfi/130/|
+
+| AR/VR/MR/PV | URL |
+| --- | :--- |
+| 1 |Udemy|
+
+| Design | URL|
+| --- | :--- |
+| 1 |Udemy|
