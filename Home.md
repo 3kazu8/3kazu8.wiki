@@ -80,7 +80,6 @@ https://note.mu/daikawai/n/n1e2e33e8b061
 | YouTue |VR（仮想現実）とAR（拡張現実）は今後どのようなビジネスチャンスを生み出すのか？|https://youtu.be/SjLr0YNDfxs|
 | YouTue |Microsoft shows off HoloLens 2 mixed reality headset at MWC|https://youtu.be/e-n90xrVXh8|
 | Web |5分でわかる！VR・AR・MRの違い！そしてSR・XRとは？|https://vrinside.jp/news/vr-ar-mr/|
-
 | Web |VR と AR、そして MR の違いは?|https://blogs.nvidia.co.jp/2018/06/05/whats-the-difference-between-vr-ar-and-mr-2/|
 | Web |「AR＝拡張現実」とは何か？ VRとの違いは？ 実現するちょっと未来のカタチ|https://kakakumag.com/pc-smartphone/?id=9609|
 | Web |“AR”とは？ 最新情報やARアプリ、活用事例など紹介|https://www.moguravr.com/ar-introduction/|
@@ -88,8 +87,38 @@ https://note.mu/daikawai/n/n1e2e33e8b061
 | Web |日経AR|https://adweb.nikkei.co.jp/ar/lp/|
 | 書籍 |ARの教科書||
 
+---
+| CATEGORY | Design| URL|
+| --- | :--- | :--- |
+|Web|「Design in Tech Report 2018 を読み解く」#02 THE GUILD勉強会 書き起こしレポート（前編）|https://goodpatch.com/blog/1st-design-in-tech-report-2018-the-guild/|
+|Web|Design in Tech Report 2018 Translation|https://ja.takram.com/projects/design-in-tech-report-2018-translation/|
+|Web|経済産業省−「産業競争力とデザインを考える研究会」の報告書を取りまとめました|http://www.meti.go.jp/press/2018/05/20180523002/20180523002.html|
+|Web|経産省・特許庁が「デザイン経営」を宣言。その実践方法や事例を解説|https://tunag.jp/ja/contents/hr-column/2952/|
+|Web|田川欣哉、深津貴之、中村洋基——トップクリエイターが語る「体験」のデザイン|https://www.webprofessional.jp/experience-design-and-how-to-penetrate-the-workplace/|
+| Web |UXデザインとは　～　身近な事例から理解する　～|https://archeco.co.jp/ux-design/what-is-ux-design/|
+| Web |note #デザイン 記事まとめ |https://note.mu/notemag/m/m57787022cedc/hashtag/102269|
+| Web |UI/UXデザイナーを目指す若手に知っておいて欲しいこと|https://blog.tsubotax.com/n/n30a70afd1f0c|
+| Web |デザイナーに読んでほしいnoteのおすすめ記事13選|https://webdesign-trends.net/entry/6956|
+| Web |UXデザイナーが理解しておきたい6つのキーワード|https://goodpatch.com/blog/about-ux/|
+| Web |THE GUILD勉強会 #03「データ×UXデザイン」 - 第一部|https://note.mu/telq/n/ned5e6a856474|
+| Web |THE GUILD勉強会 #03 「データ×UXデザイン」を開催しました|https://note.theguild.jp/n/ne30671a5c2e3|
+| Web |THE GUILD勉強会 #03「データ×UXデザイン」 まとめ|https://note.mu/shiratoriyurie/n/n804d0ff281d4|
+| 書籍| マッピングエクスペリエンス||
+| 書籍| UX戦略 |https|
+| 書籍| ユーザーインタビューを始めよう||
+| 書籍| ストーリーマッピングを始めよう||
+| 書籍| LEAN UX||
+| 書籍| ノンデザイナーズ・デザインブック||
 
-
-| Design | URL|
-| --- | :--- |
-| 1 |Udemy|
+---
+| CATEGORY | Marketing| URL|
+| --- | :--- | :--- |
+|Web|マーケティングとは？～知っておくべき基礎知識～|https://magazine.ma-jin.jp/marketing_all/66|
+|Web|今さら聞けない「マーケティングとは何か？」基礎から解説|https://nomad-journal.jp/archives/5019|
+|Web|キャズムを超えるためのマーケティング戦略とは？|https://globis.jp/article/866|
+|Web|キャズム理論とは-ハイテクマーケティングの定番|https://cyber-synapse.com/dictionary/ja-ka/chasm-theory.html|
+|Web|2019年2月更新！ 12のソーシャルメディア最新動向データまとめ|https://gaiax-socialmedialab.jp/post-30833/|
+|Web|コアなファンの獲得がカギ！成功事例から学ぶSNSマーケティング|https://media.yayoi-kk.co.jp/business/7132/|
+|Web|「マーケティングチームは何をしているのかわからない」と言われないために、成果を数字で説明する|https://markezine.jp/article/detail/30366|
+|書籍|ハッキング・マーケティング||
+|書籍|データ・ドリブン・マーケティング||
