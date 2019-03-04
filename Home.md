@@ -9,6 +9,7 @@ Welcome to the 3kazu8 wiki!
 ## top 10 Free Online Courses Websites in 2018 - Free online courses with certificates
 (https://youtu.be/Hnil5cRXNXs)
 
+## [foundit ＃4_01　画像認識モデルを作るための鉄板レシピ（講師：久保隆宏 氏）](https://youtu.be/vKDX5PBGWQA)
 
 | No. | Courses|
 | --- | :--- |
