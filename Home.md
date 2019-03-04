@@ -88,7 +88,7 @@ https://note.mu/daikawai/n/n1e2e33e8b061
 | 書籍 |ARの教科書||
 
 ---
-| CATEGORY | Design| URL|
+| CATEGORY | Design | URL|
 | --- | :--- | :--- |
 |Web|「Design in Tech Report 2018 を読み解く」#02 THE GUILD勉強会 書き起こしレポート（前編）|https://goodpatch.com/blog/1st-design-in-tech-report-2018-the-guild/|
 |Web|Design in Tech Report 2018 Translation|https://ja.takram.com/projects/design-in-tech-report-2018-translation/|
@@ -111,7 +111,7 @@ https://note.mu/daikawai/n/n1e2e33e8b061
 | 書籍| ノンデザイナーズ・デザインブック||
 
 ---
-| CATEGORY | Marketing| URL|
+| CATEGORY | Marketing | URL|
 | --- | :--- | :--- |
 |Web|マーケティングとは？～知っておくべき基礎知識～|https://magazine.ma-jin.jp/marketing_all/66|
 |Web|今さら聞けない「マーケティングとは何か？」基礎から解説|https://nomad-journal.jp/archives/5019|
