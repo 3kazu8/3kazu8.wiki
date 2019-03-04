@@ -40,13 +40,41 @@ https://note.mu/daikawai/n/n1e2e33e8b061
 
 | CATEGORY | Name | URL|
 | --- | :--- | :--- |
-| 雑誌 |モーターファン・イラストレーテッドVol.70「次世代主力エンジンの実力」| http://motorfan-i.com/mfi/70/|
-| 雑誌 |モーターファン・イラストレーテッドVol.73「つなぐ・とめる・はめる」| http://motorfan-i.com/mfi/73/|
-| 雑誌 |モーターファン・イラストレーテッドVol.87「ボディ・コンストラクションⅢ」| http://motorfan-i.com/mfi/87/|
-| 雑誌 |モーターファン・イラストレーテッド Vol.101「パワートレーン＆サスペンション徹底評価」| http://motorfan-i.com/mfi/101/|
-| 雑誌 |モーターファン・イラストレーテッド Vol.105「MTの逆襲〜MT/AMTの技術革新」| http://motorfan-i.com/mfi/105/|
-| 雑誌 |モーターファン・イラストレーテッド Vol.125「The 全輪駆動」| http://motorfan-i.com/mfi/125/|
-| 雑誌 |モーターファン・イラストレーテッド Vol.130「「剛性」と「強度」」| http://motorfan-i.com/mfi/130/|
+| 書籍 |クルマはかくして作られる いかにして自動車の部品は設計され生産されているのか| |
+| 書籍 |クルマはかくして作られる　2 部品の設計技術と生産技術| |
+| 書籍 |クルマはかくして作られる　3 ねじの基礎からGT-Rのトランスアクスルまで| |
+| 書籍 |クルマはかくして作られる　４ レクサスLFAの設計と生産| |
+| 書籍 |クルマはかくして作られる　5 レクサスLSにみる高級車の設計と生産| |
+| 書籍 |超クルマはかくして作られる| |
+| 書籍 |自動車の不思議 (図解雑学)| |
+| 雑誌 |WRC PLUS 2012 vol.03 トヨタの鼓動──WRC復帰へのロードマップ」| http://www.as-books.jp/books/info.php?no=WRC20120526|
+| 雑誌 |RALLY PLUS 19年ぶりの王座獲得 復帰2年目にしてつかんだ栄光| http://www.as-books.jp/books/info.php?no=RLP20190122|
+| 雑誌 |RALLY PLUS ２位表彰台！！トヨタＷＲＣ復帰戦を全方位詳報　２０１７年ラリーモンテカルロ速報号| |
+| 雑誌 |RALLY PLUS 特別編集 トヨタ 頂点への決意-デビューイヤーを完全網羅| |
+| 雑誌 |MotorFan illustrated Vol.70「次世代主力エンジンの実力」| http://motorfan-i.com/mfi/70/|
+| 雑誌 |MotorFan illustrated Vol.73「つなぐ・とめる・はめる」| http://motorfan-i.com/mfi/73/|
+| 雑誌 |MotorFan illustrated Vol.87「ボディ・コンストラクションⅢ」| http://motorfan-i.com/mfi/87/|
+| 雑誌 |MotorFan illustrated Vol.101「パワートレーン＆サスペンション徹底評価」| http://motorfan-i.com/mfi/101/|
+| 雑誌 |MotorFan illustrated Vol.105「MTの逆襲〜MT/AMTの技術革新」| http://motorfan-i.com/mfi/105/|
+| 雑誌 |MotorFan illustrated Vol.125「The 全輪駆動」| http://motorfan-i.com/mfi/125/|
+| 雑誌 |MotorFan illustrated Vol.130「「剛性」と「強度」」| http://motorfan-i.com/mfi/130/|
+| YouTue |How to make a WRC car - behind the scenes at M-Sport| https://youtu.be/FYbMk50awO0|
+| YouTue |Toyota Mirai FULL PRODUCTION in Japan| https://youtu.be/kCRa-5NJOoU|
+| YouTue |CAR FACTORY : NEW 2017 TOYOTA PRIUS PRODUCTION l TSUTSUMI PLANT (JPN)| https://youtu.be/t0E66vaiXeg|
+| YouTue |CAR FACTORY : VOLKSWAGEN E-GOLF PRODUCTION l ASSEMBLY LINE WOLFSBURG (GER)|https://youtu.be/W5mZxvqxaYM|
+| YouTue |CAR FACTORY : VOLKSWAGEN Golf Production Line 2017 - HOW IT'S MADE|https://youtu.be/GlZ8BimtqOA|
+| YouTue |Volkswagen Golf 7 Production|https://youtu.be/qTNYyEFMBaI|
+| YouTue |VW Golf Estate/Variant Production|https://youtu.be/-d8JdJQisag|
+| YouTue |R35GT-Rの組み立て工場に潜入!!【Best MOTORing】2008|https://youtu.be/gXnOANWORhM|
+| YouTue |工場へ行こうPART2　ホンダ鈴鹿製作所 クルマの王者！日本一売れる“軽”の秘密！　2019年1月12日 放送|https://youtu.be/7URi8iA7_5c|
+| YouTue |WRC Night Service of Ott Tanak's Rally Car - WRC Australia 2018|https://youtu.be/jvFdoTwjvvw|
+| YouTue |WRC Tour de Corse Corsica 2018 Service Park Bastia|https://youtu.be/UOLE5Sn64qI|
+| YouTue |トヨタ WRC復帰への軌跡 〜ゼロからチームを創り上げた男たち〜|https://youtu.be/MRAP4JN8HUA|
+| YouTue |DAY1-3 YARIS WRCエンジン開発秘話|https://youtu.be/lFCyc_iWcsY|
+| YouTue |2018 WRCチャンピオンマシン, ヤリスは異次元世界!!TGRF RALLY,SS1,7台走行Yaris@Fuji|https://youtu.be/78PGnO6NT38|
+
+
+
 
 | AR/VR/MR/PV | URL |
 | --- | :--- |
