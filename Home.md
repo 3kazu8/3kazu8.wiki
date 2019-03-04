@@ -73,12 +73,22 @@ https://note.mu/daikawai/n/n1e2e33e8b061
 | YouTue |DAY1-3 YARIS WRCエンジン開発秘話|https://youtu.be/lFCyc_iWcsY|
 | YouTue |2018 WRCチャンピオンマシン, ヤリスは異次元世界!!TGRF RALLY,SS1,7台走行Yaris@Fuji|https://youtu.be/78PGnO6NT38|
 
+---
+| CATEGORY | AR/VR/MR/PV | URL|
+| --- | :--- | :--- |
+| YouTue |VR and AR at Google (Google I/O '17)|https://youtu.be/tto90e-DfeM|
+| YouTue |VR（仮想現実）とAR（拡張現実）は今後どのようなビジネスチャンスを生み出すのか？|https://youtu.be/SjLr0YNDfxs|
+| YouTue |Microsoft shows off HoloLens 2 mixed reality headset at MWC|https://youtu.be/e-n90xrVXh8|
+| Web |5分でわかる！VR・AR・MRの違い！そしてSR・XRとは？|https://vrinside.jp/news/vr-ar-mr/|
+
+| Web |VR と AR、そして MR の違いは?|https://blogs.nvidia.co.jp/2018/06/05/whats-the-difference-between-vr-ar-and-mr-2/|
+| Web |「AR＝拡張現実」とは何か？ VRとの違いは？ 実現するちょっと未来のカタチ|https://kakakumag.com/pc-smartphone/?id=9609|
+| Web |“AR”とは？ 最新情報やARアプリ、活用事例など紹介|https://www.moguravr.com/ar-introduction/|
+| Web |iOSのための拡張現実|https://www.apple.com/jp/ios/augmented-reality/|
+| Web |日経AR|https://adweb.nikkei.co.jp/ar/lp/|
+| 書籍 |ARの教科書||
 
 
-
-| AR/VR/MR/PV | URL |
-| --- | :--- |
-| 1 |Udemy|
 
 | Design | URL|
 | --- | :--- |
