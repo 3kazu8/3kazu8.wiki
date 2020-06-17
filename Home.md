@@ -1,5 +1,22 @@
 Welcome to the 3kazu8 wiki!
 
+### memo
+- [Enterprise-grade conversational bot](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/ai/conversational-bot)
+- [Top 20 Customer Journey Mapping Tools: An Overview](https://mopinion.com/top-20-customer-journey-mapping-tools-an-overview/)
+- [Stop Forcing Users To Submit Support Tickets](https://usabilitygeek.com/stop-users-submit-support-tickets/)
+- [The Pega Cosmos design system helps teams quickly achieve ideal experiences in your business apps.](https://design.pega.com/)
+- [Progress Trackers in UX Design](https://uxplanet.org/progress-trackers-in-ux-design-4319cef1c600)
+- [SHANNON BALKE](http://shannonbalke.com/4moms-infant-car-seat)
+- [scaledagileframework](https://www.scaledagileframework.com/#)
+- [Everything you need to know about Design Systems](https://uxdesign.cc/everything-you-need-to-know-about-design-systems-54b109851969)
+- [What is a Design System – Everything You Need to Know](https://uxmisfit.com/2019/03/26/what-is-a-design-system-everything-you-need-to-know/)
+- [7 requirements of a holistic Design System](https://uxdesign.cc/7-requirements-of-a-holistic-design-system-154fd6bdd9a5)
+- [クラウドネイティブトランスフォーメーションのススメ](https://www.slideshare.net/hiromasaoka/guide-for-cloud-native-transformation?ref=)
+- [de:code 2019 SP07 実践NoOps](https://www.slideshare.net/hiromasaoka/decode-2019-sp07-noops)
+---
+- [GoogleとOpenAI、画像分類ニューラルネットワークの意思決定プロセスを可視化する手法をオープンソースで発表。すぐに試せるデモあり](https://shiropen.com/seamless/activation-atlases)
+- [CNNを使った分類問題の判断根拠（画像編）](https://tech.jxpress.net/entry/2018/12/12/130057)
+
 ## 概要
 
 * 日時：2018年6月22日（金） 19:00～21:00（18:30開場）
