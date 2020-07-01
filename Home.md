@@ -1,5 +1,8 @@
 Welcome to the 3kazu8 wiki!
-
+- https://goodpatch.com/blog/uidesigner-skill-ooui-structure/
+- https://shunyaueta.com/posts/2020-04-25/
+- https://www.youtube.com/watch?v=69v5_xpoFCE&list=TLGG4AWtArFmoTUwMTA3MjAyMA
+---
 ### memo
 - [Enterprise-grade conversational bot](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/ai/conversational-bot)
 - [Top 20 Customer Journey Mapping Tools: An Overview](https://mopinion.com/top-20-customer-journey-mapping-tools-an-overview/)
