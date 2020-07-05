@@ -1,3 +1,6 @@
+- [Office365 Teams 初めて使う人から活用方法まで 10 頁で紹介（01/10）](https://cyber-bb.jp/Office365/wp/teams-20170707/)
+- [Teamsの使い方を解説！導入メリットやテレワークにもおすすめの理由](https://www.onamae-office.com/office365column/oaapp/teams/)
+---
 ### 質問
 https://browserobo.github.io/hackathon2017/docs/20170318-WoT-ka.pdf
 https://qiita.com/yumetodo/items/a242e13c1a4ccf63296f
