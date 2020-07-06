@@ -2,6 +2,8 @@ Welcome to the 3kazu8 wiki!
 - https://goodpatch.com/blog/uidesigner-skill-ooui-structure/
 - https://shunyaueta.com/posts/2020-04-25/
 - https://www.youtube.com/watch?v=69v5_xpoFCE&list=TLGG4AWtArFmoTUwMTA3MjAyMA
+- [The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction](https://shunyaueta.com/posts/2020-04-25/)
+- [CloudNative Days Tokyo オンライン上映会 #1](https://youtu.be/SN8_LwwSPZo)
 ---
 ### memo
 - [Enterprise-grade conversational bot](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/ai/conversational-bot)
