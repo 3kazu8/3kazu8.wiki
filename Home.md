@@ -1,4 +1,5 @@
 Welcome to the 3kazu8 wiki!
+- [いまこそ「良い仕様書」がチームの生産性の鍵となる。ので、仕様書に含めたい 14 のポイントについてまとめました。](https://note.com/fmkpro1984/n/n09a2f5b01f33)
 - https://goodpatch.com/blog/uidesigner-skill-ooui-structure/
 - https://shunyaueta.com/posts/2020-04-25/
 - https://www.youtube.com/watch?v=69v5_xpoFCE&list=TLGG4AWtArFmoTUwMTA3MjAyMA
