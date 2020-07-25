@@ -6,6 +6,7 @@ Welcome to the 3kazu8 wiki!
 - [The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction](https://shunyaueta.com/posts/2020-04-25/)
 - [CloudNative Days Tokyo オンライン上映会 #1](https://youtu.be/SN8_LwwSPZo)
 - [情報構造設計の基礎知識](https://www.slideshare.net/rikiha/ss-84043896)
+- [Awesome Interviews（面接で聞かれそうな技術的な質問）](https://github.com/MaximAbramchuck/awesome-interview-questions)
 ---
 ### memo
 - [Enterprise-grade conversational bot](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/ai/conversational-bot)
