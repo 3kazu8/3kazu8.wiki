@@ -8,6 +8,7 @@ Welcome to the 3kazu8 wiki!
 - [CloudNative Days Tokyo オンライン上映会 #1](https://youtu.be/SN8_LwwSPZo)
 - [情報構造設計の基礎知識](https://www.slideshare.net/rikiha/ss-84043896)
 - [Awesome Interviews（面接で聞かれそうな技術的な質問）](https://github.com/MaximAbramchuck/awesome-interview-questions)
+- [世界で2億5,000万人を夢中にさせた伝説のゲーム「フォートナイト」に隠されたUXの秘密](https://youtu.be/1X9bbPnYD1E?t=1470)
 ---
 ### memo
 - [Enterprise-grade conversational bot](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/ai/conversational-bot)
