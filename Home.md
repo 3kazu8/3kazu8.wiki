@@ -1,4 +1,5 @@
 Welcome to the 3kazu8 wiki!
+- [Designer's MTG #9 Information Architecture編 レポート！](https://tech.pepabo.com/2020/05/07/designers-meeting-issue9/)
 - [ソフトウェア・デザインとPMのキャリア](https://note.com/ikutani41/n/nf2cd6035c49d)
 - [いまこそ「良い仕様書」がチームの生産性の鍵となる。ので、仕様書に含めたい 14 のポイントについてまとめました。](https://note.com/fmkpro1984/n/n09a2f5b01f33)
 - https://goodpatch.com/blog/uidesigner-skill-ooui-structure/
