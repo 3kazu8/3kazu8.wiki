@@ -13,6 +13,8 @@
 
 
 # PM
+- [プロダクトマネージャー向けの講座まとめ](https://note.com/ozyozyo/n/n0cdcb99f9c1d)
+- [プロダクトマネジメント研修の事例紹介 - デンソー様 2020年新卒向け](https://note.com/tably/n/nba59a3f83a81)
 - [プロダクトの成功に必要な 3 つのステージと 20 のタスクについて：現場の動き方をまとめました](https://note.com/fmkpro1984/n/n15981750a092)
 - [先行指標と遅行指標から見るプロダクトマネージャーの役割とは](https://note.com/yskur/n/n518e055d2df1)
 - [創業から3年半続いたエンジニア0の歴史に幕が降りた](https://aboutproduct.jp/)
