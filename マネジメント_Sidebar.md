@@ -33,3 +33,4 @@
 
 ## リーダー
 - [「違い」を生むリーダーのスピーチとは](https://net.keizaikai.co.jp/archives/21868)
+- [【1枚でわかる】『WHO YOU ARE』ベン・ホロウィッツ](https://www.biz-knowledge.com/entry/who-you-are)
