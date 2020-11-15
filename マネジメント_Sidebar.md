@@ -34,6 +34,7 @@
 ## 研修資料
 - [ペパボの新卒研修で利用した資料を公開します](https://tech.pepabo.com/2020/09/09/newbie-training-2020/)
 - [研修資料まとめ.md](https://gist.github.com/gcchaan/02f4746a323acac4095c30e0783a3912)
+- [2020年度 ミクシィ新卒研修 -設計・テスト- / 2020 design test mixi training](https://speakerdeck.com/rockname/2020-design-test-mixi-training)
 
 ## Start UP
 - [フルスタック・スタートアップ (a16z)](https://review.foundx.jp/entry/the-full-stack-startup)
