@@ -1,4 +1,5 @@
 Welcome to the 3kazu8 wiki!
+- [Qiita:質問は恥ではないし役に立つ](https://qiita.com/seki_uk/items/4001423b3cd3db0dada7)
 - [Designer's MTG #9 Information Architecture編 レポート！](https://tech.pepabo.com/2020/05/07/designers-meeting-issue9/)
 -[a](https://drive.google.com/file/d/1NpOFX1S7KqEcFClC8HMat5gkdap1iJ7y/view?usp=drive_web)
 - [ソフトウェア・デザインとPMのキャリア](https://note.com/ikutani41/n/nf2cd6035c49d)
