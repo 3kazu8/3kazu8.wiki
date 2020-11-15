@@ -27,3 +27,9 @@
 
 # 研修資料
 - [ペパボの新卒研修で利用した資料を公開します](https://tech.pepabo.com/2020/09/09/newbie-training-2020/)
+
+# Start UP
+- [フルスタック・スタートアップ (a16z)](https://review.foundx.jp/entry/the-full-stack-startup)
+
+#リーダー
+- [「違い」を生むリーダーのスピーチとは](https://net.keizaikai.co.jp/archives/21868)
