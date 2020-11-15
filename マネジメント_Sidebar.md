@@ -16,6 +16,7 @@
 - [メルカリの絶対評価を取り入れた新しい人事評価制度](https://www.ashita-team.com/jinji-online/category1/4368)
 - [メルカリ・メルペイCTOが赤裸々に明かす、エンジニア採用の実態 Part.1](https://logmi.jp/tech/articles/322420)
 - [クックパッド、VOYAGE、メルカリが語るエンジニアにとって理想の制度](https://weekly.ascii.jp/elem/000/001/683/1683324/2/)
+- [「普通の人、特別な結果」 byプロダクトマネージャーカンファレンス2019_議事録](https://note.com/osi_ire/n/nbbfb1bdba15f)
 
 ## PM
 - [プロダクトマネージャー向けの講座まとめ](https://note.com/ozyozyo/n/n0cdcb99f9c1d)
