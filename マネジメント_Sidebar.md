@@ -4,10 +4,13 @@
 - [エンジニアの評価グレード制の導入について](https://devblog.thebase.in/entry/2020/10/13/000000)
 - [【飲食×テクノロジー】非IT領域にテクノロジーを生かし、今までなかった価値を提供](https://note.com/stafes/n/nb3555f084c35)
 - [動画 |【オンラインCTO対談 FiNC×キャディ】エンジニアキャリアとしてのベンチャー企業CTO & VPoE](https://www.youtube.com/watch?v=nCLyLk_rUrY&feature=youtu.be)
+- [テックリードという役割を半年やって気づいた「伝え続ける」ことの重要性](https://note.com/kibs/n/n5510e4c31a06)
 
-# マネジメント
+# マネジメント、組織
 - [経営スタンスの４象限とは？『カルチャーモデル　最高の組織文化のつくり方』【無料公開#27】](https://note.com/discover21/n/n0e938cda17a4)
 - [おわりに『カルチャーモデル　最高の組織文化のつくり方』【無料公開#30】](https://note.com/discover21/n/n74aaf20973a7)
+- [エンジニアリングマネージャーとして持つべき7つのスキル](https://note.com/unlearned/n/n98ed42f73bfc)
+
 
 # PM
 - [プロダクトの成功に必要な 3 つのステージと 20 のタスクについて：現場の動き方をまとめました](https://note.com/fmkpro1984/n/n15981750a092)
@@ -19,3 +22,6 @@
 - [Pairsにおけるプロダクトリーダーシップについて](https://speakerdeck.com/kanadadada/pairsniokerupurodakutoridasitupunituite)
 - [『LINEマンガ』から学ぶ38のグロース施策](https://note.com/konosuke_nkj/n/n786f5f02bdbd)
 - [リモートワーク虎の巻──目の届かないところで、一目置かれる方法](https://www.fastgrow.jp/articles/method-for-startup-rookies-07)
+
+# 研修資料
+- [ペパボの新卒研修で利用した資料を公開します](https://tech.pepabo.com/2020/09/09/newbie-training-2020/)
