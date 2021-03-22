@@ -13,6 +13,16 @@ Welcome to the 3kazu8 wiki!
 - [Awesome Interviews（面接で聞かれそうな技術的な質問）](https://github.com/MaximAbramchuck/awesome-interview-questions)
 - [世界で2億5,000万人を夢中にさせた伝説のゲーム「フォートナイト」に隠されたUXの秘密](https://youtu.be/1X9bbPnYD1E?t=1470)
 ---
+## 異常検知
+- [【連載③】少量の学習データで機能する異常検知手法 -DifferNet-【不良品検知ブログ】](https://blog.brainpad.co.jp/entry/2021/01/15/110000)
+- [ICLR2020の異常検知論文を実装してみた](https://qiita.com/kogepan102/items/122b2862ad5a51180656)
+- [【異常検知】学習ゼロの衝撃！を可視化する](https://qiita.com/shinmura0/items/5f2c363812f7cdcc8771)
+- [正常データだけで学習する異常検知AIに新手法、半導体ウェーハで検知精度90％超も](https://monoist.atmarkit.co.jp/mn/articles/2012/15/news039.html)
+- [異常検知連載シリーズその2 #自己符号化器による異常検知](https://qiita.com/skillup_ai/items/24b746dea43e2b876de0)
+
+- [Operating Lambda: イベント駆動型アーキテクチャにおけるアンチパターン – Part 3](https://aws.amazon.com/jp/blogs/news/compute-operating-lambda-anti-patterns-in-event-driven-architectures-part-3/)
+- [AWSモダンアプリケーション開発](https://d1.awsstatic.com/whitepapers/ja_JP/modern-application-development-on-aws.pdf)
+---
 ### memo
 - [Enterprise-grade conversational bot](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/ai/conversational-bot)
 - [Top 20 Customer Journey Mapping Tools: An Overview](https://mopinion.com/top-20-customer-journey-mapping-tools-an-overview/)
